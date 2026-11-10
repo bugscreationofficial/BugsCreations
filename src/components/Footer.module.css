@@ -100,17 +100,25 @@
 
 .contactItem {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 10px;
   color: var(--text-secondary);
   font-size: 14px;
   margin-bottom: 14px;
   word-break: break-word;
+  text-decoration: none;
+  line-height: 1.5;
+  transition: color 0.3s ease;
+}
+
+.contactItem:hover {
+  color: var(--text-primary);
 }
 
 .contactItem svg {
   color: var(--brand-red);
   flex-shrink: 0;
+  margin-top: 3px;
 }
 
 .bottom {

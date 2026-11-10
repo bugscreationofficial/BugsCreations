@@ -64,10 +64,16 @@ const Footer = () => {
               <Phone size={16} />
               <span>+91 97781 86821</span>
             </a>
-            <div className={styles.contactItem}>
+            <a 
+              href="https://share.google/8JEi0RqhFtCE23e6J" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className={styles.contactItem} 
+              aria-label="View Bugs Creation on Google Maps"
+            >
               <MapPin size={16} />
-              <span>Kozhikode, Kerala, India</span>
-            </div>
+              <span>Soya Arcade, Valiyangadi, Cherooty Road, Kozhikode, Kerala 673001</span>
+            </a>
           </div>
         </div>
 
