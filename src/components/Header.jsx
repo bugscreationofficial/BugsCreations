@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import BugsCreationLogo from './BugsCreationLogo';
 import styles from './Header.module.css';
 
-const Header = ({ openContactModal }) => {
+const Header = ({ openContactModal, logoRef, isLogoDocked = true }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -25,7 +25,16 @@ const Header = ({ openContactModal }) => {
     <header className={`${styles.header} ${isScrolled ? styles.scrolled : ''}`}>
       <div className={`container ${styles.inner}`}>
         <a href="#" className={styles.logo} aria-label="Bugs Creation Home">
-          <BugsCreationLogo height={36} variant="compact" />
+          <span
+            ref={logoRef}
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              opacity: isLogoDocked ? 1 : 0,
+            }}
+          >
+            <BugsCreationLogo height={36} variant="compact" />
+          </span>
         </a>
 
         <nav className={styles.desktopNav}>

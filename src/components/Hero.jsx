@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import styles from './Hero.module.css';
 
-const Hero = ({ openContactModal }) => {
+const Hero = ({ openContactModal, isReady = true }) => {
   const blobRef = useRef(null);
 
   useEffect(() => {
@@ -34,7 +34,7 @@ const Hero = ({ openContactModal }) => {
         <motion.div
           className={styles.tagline}
           initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
+          animate={isReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.6 }}
         >
           <div className={styles.statusDot}></div>
@@ -44,8 +44,8 @@ const Hero = ({ openContactModal }) => {
         <motion.h1
           className={styles.title}
           initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
+          animate={isReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 }}
+          transition={{ duration: 0.8, delay: 0.15 }}
         >
           We Build Brands
           <br />
@@ -57,8 +57,8 @@ const Hero = ({ openContactModal }) => {
         <motion.p
           className={styles.subtitle}
           initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.5, duration: 0.8 }}
+          animate={isReady ? { opacity: 1 } : { opacity: 0 }}
+          transition={{ delay: 0.4, duration: 0.8 }}
         >
           From brand discovery to performance marketing — we create{' '}
           powerful brand experiences that spark conversations.
@@ -67,8 +67,8 @@ const Hero = ({ openContactModal }) => {
         <motion.div
           className={styles.actions}
           initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.7, duration: 0.5 }}
+          animate={isReady ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+          transition={{ delay: 0.55, duration: 0.5 }}
         >
           <a href="#" onClick={(e) => { e.preventDefault(); if (openContactModal) openContactModal(); }} className={styles.primaryBtn}>
             Start a Project
@@ -82,8 +82,8 @@ const Hero = ({ openContactModal }) => {
         <motion.div
           className={styles.statsRow}
           initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1, duration: 0.6 }}
+          animate={isReady ? { opacity: 1 } : { opacity: 0 }}
+          transition={{ delay: 0.8, duration: 0.6 }}
         >
           <div className={styles.stat}>
             <span className={styles.statNum}>10+</span>
