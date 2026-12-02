@@ -1,12 +1,17 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, AlertCircle, CheckCircle2, ArrowUpRight } from 'lucide-react';
+import { X, AlertCircle, CheckCircle2, ChevronDown, ArrowUpRight } from 'lucide-react';
 import { SERVICE_GUIDES } from '../data/serviceGuides';
 import styles from './ServiceGuideModal.module.css';
 
 const ServiceGuideModal = ({ guideKey, onClose, onStartProject }) => {
   const guide = guideKey ? SERVICE_GUIDES[guideKey] : null;
   const isOpen = Boolean(guide);
+  const [openFaqIndex, setOpenFaqIndex] = useState(0);
+
+  useEffect(() => {
+    setOpenFaqIndex(0);
+  }, [guideKey]);
 
   useEffect(() => {
     if (!isOpen) return undefined;
@@ -304,6 +309,59 @@ const ServiceGuideModal = ({ guideKey, onClose, onStartProject }) => {
                   <p className={styles.partNote}>{guide.mistakes.note}</p>
                 )}
               </section>
+
+              {/* Frequently Asked Questions */}
+              {guide.faqs?.length > 0 && (
+                <section className={styles.sectionBlock}>
+                  <div className={styles.blockHeader}>
+                    <h3 className={styles.sectionTitle}>Frequently Asked Questions</h3>
+                    <p className={styles.sectionIntro}>
+                      Common questions businesses ask before starting {guide.serviceName.toLowerCase()}.
+                    </p>
+                  </div>
+                  <div className={styles.faqList}>
+                    {guide.faqs.map((faq, idx) => {
+                      const isFaqOpen = openFaqIndex === idx;
+                      return (
+                        <div
+                          key={faq.q}
+                          className={`${styles.faqItem} ${isFaqOpen ? styles.faqItemOpen : ''}`}
+                        >
+                          <button
+                            type="button"
+                            className={styles.faqQuestion}
+                            aria-expanded={isFaqOpen}
+                            onClick={() => setOpenFaqIndex(isFaqOpen ? null : idx)}
+                          >
+                            <span className={styles.faqQuestionLeft}>
+                              <span className={styles.faqNum}>Q{idx + 1}</span>
+                              <span>{faq.q}</span>
+                            </span>
+                            <ChevronDown
+                              size={18}
+                              className={`${styles.faqChevron} ${isFaqOpen ? styles.faqChevronOpen : ''}`}
+                              aria-hidden="true"
+                            />
+                          </button>
+                          <AnimatePresence initial={false}>
+                            {isFaqOpen && (
+                              <motion.div
+                                initial={{ height: 0, opacity: 0 }}
+                                animate={{ height: 'auto', opacity: 1 }}
+                                exit={{ height: 0, opacity: 0 }}
+                                transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+                                className={styles.faqAnswerWrap}
+                              >
+                                <p className={styles.faqAnswer}>{faq.a}</p>
+                              </motion.div>
+                            )}
+                          </AnimatePresence>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </section>
+              )}
 
               {/* Closing Callout */}
               <section className={styles.closingBox}>

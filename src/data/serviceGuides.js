@@ -96,6 +96,28 @@ export const SERVICE_GUIDES = {
         { title: 'Changing the brand whenever you get bored.', text: 'Customers need time to recognise you, so refresh the brand, not reinvent it.' },
       ],
     },
+    faqs: [
+      {
+        q: 'Why should we do brand strategy before designing a logo?',
+        a: 'Strategy defines who your customers are, what makes you different, and how your brand should feel. Without it, a logo is just decoration rather than a meaningful business symbol.',
+      },
+      {
+        q: 'Can small businesses and startups benefit from brand strategy, or is it only for large companies?',
+        a: 'Small businesses often benefit the most because clear positioning and consistent visuals help them stand out quickly without needing huge advertising budgets.',
+      },
+      {
+        q: 'What is included in a typical brand identity package?',
+        a: 'It usually includes the primary logo and variations, colour palette, typography, graphic style, tone of voice notes, and a concise brand guideline plus key templates.',
+      },
+      {
+        q: 'We already have a logo — do we have to throw it away?',
+        a: 'Not always. Depending on your goals, we can build a strategy around your existing logo, refine its presentation, or refresh your surrounding visual system for consistency.',
+      },
+      {
+        q: 'How long does it take to complete brand strategy and identity work?',
+        a: 'Most brand strategy and identity projects take between 2 to 5 weeks depending on discovery depth, design iterations, and the number of collateral templates needed.',
+      },
+    ],
     closing: {
       title: 'Build a brand people remember',
       paragraphs: [
@@ -205,6 +227,28 @@ export const SERVICE_GUIDES = {
         { title: 'Stopping too early.', text: 'Campaigns need sufficient time and data for meaningful evaluation and improvement.' },
       ],
     },
+    faqs: [
+      {
+        q: 'How is an advertising campaign different from posting regular social media updates?',
+        a: 'Regular posts keep your audience engaged day to day, while an advertising campaign is a structured, time-bound effort with a specific goal, creative theme, budget, and measurable outcome.',
+      },
+      {
+        q: 'Which platforms should our business advertise on?',
+        a: 'That depends on where your buyers spend time and how they search. For example, Google Ads captures active intent, while Instagram, Facebook, YouTube, and outdoor media build awareness and demand.',
+      },
+      {
+        q: 'What budget is needed to start an advertising campaign?',
+        a: 'Budgets vary by industry, location, and goal. We help you structure a realistic starting budget, test creatives, and scale what delivers enquiries or sales profitably.',
+      },
+      {
+        q: 'Do we need a landing page or website for our campaign?',
+        a: 'While some campaigns use instant lead forms or WhatsApp clicks, a dedicated, fast landing page usually improves trust, explains your offer clearly, and increases conversion quality.',
+      },
+      {
+        q: 'How soon can we see results from a campaign?',
+        a: 'Paid digital campaigns can start generating impressions and clicks within days, while creative testing and audience learning usually take 2 to 4 weeks to stabilise for stronger ROI.',
+      },
+    ],
     closing: {
       title: 'Build campaigns that bring results',
       paragraphs: [
@@ -311,6 +355,28 @@ export const SERVICE_GUIDES = {
         { title: 'Publishing without proofreading.', text: 'Spelling mistakes, incorrect information, and unclear sentences reduce credibility.' },
       ],
     },
+    faqs: [
+      {
+        q: 'Do we need both content writing and copywriting for our business?',
+        a: 'Yes. Content writing (blogs, guides, educational posts) builds trust and search visibility, while copywriting (landing pages, ads, product pages) persuades visitors to enquire or purchase.',
+      },
+      {
+        q: 'Can you match our existing brand tone and industry style?',
+        a: 'Yes. Before writing, we review your brand voice, audience profile, and business goals so every headline, caption, and webpage sounds natural and consistent.',
+      },
+      {
+        q: 'Is website copy written with SEO in mind?',
+        a: 'Yes. We structure headings, page copy, and product descriptions around real search intent while keeping the writing clear, readable, and persuasive for human readers.',
+      },
+      {
+        q: 'How do you handle technical or specialised business topics?',
+        a: 'We combine competitor and topic research with short discovery discussions with your team so complex products or services are explained accurately in simple language.',
+      },
+      {
+        q: 'Can we request revisions if we want to adjust messaging?',
+        a: 'Of course. Every content and copywriting deliverable includes structured review rounds so the final wording aligns accurately with your offer and brand voice.',
+      },
+    ],
     closing: {
       title: 'Create content that connects and converts',
       paragraphs: [
@@ -422,6 +488,28 @@ export const SERVICE_GUIDES = {
         { title: 'Expecting instant results.', text: 'Building an online presence, audience trust, and organic visibility takes consistency and time.' },
       ],
     },
+    faqs: [
+      {
+        q: 'Do we need to be active on every social media platform?',
+        a: 'No. It is much more effective to focus consistently on 1 to 3 platforms where your ideal customers actually spend time rather than spreading resources too thin.',
+      },
+      {
+        q: 'How often should our business post on social media?',
+        a: 'Consistency matters more than volume. Most businesses perform well with 3 to 5 purposeful posts or reels per week supported by regular stories and timely replies.',
+      },
+      {
+        q: 'Does social media marketing include graphic design and reels?',
+        a: 'Yes. A complete social media workflow covers content calendars, static creatives, carousel posts, short-form reels, captions, hashtags, and performance reporting.',
+      },
+      {
+        q: 'Should we combine organic social media with paid ads?',
+        a: 'Yes. Organic content builds authenticity and community trust, while paid Meta or Google ads expand reach to new local or national buyers much faster.',
+      },
+      {
+        q: 'How will we measure if digital marketing is working?',
+        a: 'We track meaningful business indicators—reach, engagement, profile visits, website clicks, enquiries, and conversions—rather than looking at follower counts alone.',
+      },
+    ],
     closing: {
       title: 'Build a strong digital presence',
       paragraphs: [
@@ -550,6 +638,28 @@ export const SERVICE_GUIDES = {
         { title: 'Not calculating profitability.', text: 'Advertising revenue alone does not show whether a campaign is profitable; other business costs must also be considered.' },
       ],
     },
+    faqs: [
+      {
+        q: 'What is the difference between boosting a post and running performance marketing?',
+        a: 'Boosting mainly increases visibility and engagement, whereas performance marketing uses conversion tracking, structured funnels, audience segmentation, and landing pages to drive leads or sales.',
+      },
+      {
+        q: 'Which platforms work best for performance marketing?',
+        a: 'Google Search and Shopping capture buyers actively searching for products or services, while Meta (Instagram/Facebook), YouTube, and LinkedIn help generate demand and retarget visitors.',
+      },
+      {
+        q: 'How do you track leads and sales accurately?',
+        a: 'We configure conversion pixels, Google Analytics 4 events, form-submission tracking, and UTM parameters so you can see which campaigns and ads produce real enquiries or purchases.',
+      },
+      {
+        q: 'What if we get clicks or enquiries, but lead quality is low?',
+        a: 'We refine audience targeting, tighten ad copy to set clear expectations, add qualifying form fields, and improve landing page messaging to attract genuine buyers.',
+      },
+      {
+        q: 'How long does campaign optimisation take?',
+        a: 'Ad algorithms typically need 2 to 4 weeks of initial data before meaningful scaling decisions are made, followed by ongoing weekly testing of creatives, audiences, and bids.',
+      },
+    ],
     closing: {
       title: 'Turn advertising into measurable growth',
       paragraphs: [
@@ -869,6 +979,28 @@ export const SERVICE_GUIDES = {
         { title: 'Ignoring repeat customers.', text: 'Focusing only on acquiring new customers can make long-term growth more expensive.' },
       ],
     },
+    faqs: [
+      {
+        q: 'Should we start with our own ecommerce website or sell on marketplaces like Amazon and Flipkart?',
+        a: 'Marketplaces give immediate access to active shoppers, while your own website gives you full control over branding and customer relationships. Many brands start with one and expand to combine both.',
+      },
+      {
+        q: 'Why are product listings not converting even when we run ads?',
+        a: 'Paid traffic often fails to convert if titles lack clarity, photos look low-quality, key specifications or shipping details are missing, or pricing is uncompetitive.',
+      },
+      {
+        q: 'Can you help optimise existing Shopify, WooCommerce, or Amazon listings?',
+        a: 'Yes. We audit and upgrade product titles, bullet points, keywords, product creatives, category structure, and checkout or ad funnels across both stores and marketplaces.',
+      },
+      {
+        q: 'How do ROAS and ACOS differ when measuring ecommerce ads?',
+        a: 'ROAS measures revenue earned per rupee spent (e.g., 5x), while ACOS expresses ad spend as a percentage of attributed sales (e.g., 20%). Both must be weighed against margins and shipping costs.',
+      },
+      {
+        q: 'How can we encourage repeat purchases from existing buyers?',
+        a: 'Consistent post-purchase care, consented email and WhatsApp reminders, loyalty offers, and personalised product recommendations help turn one-time buyers into repeat customers.',
+      },
+    ],
     closing: {
       title: 'Build an online store that attracts and converts customers',
       paragraphs: [
@@ -1150,6 +1282,28 @@ export const SERVICE_GUIDES = {
       ],
       note: 'Google specifically advises that there is no special AI markup or guaranteed shortcut required for visibility in its generative search features.',
     },
+    faqs: [
+      {
+        q: 'Can you guarantee our business will rank #1 on ChatGPT or Google AI Overviews?',
+        a: 'No agency can legitimately guarantee fixed AI rankings because AI platforms evaluate multiple changing sources and user contexts. Our work focuses on technical clarity, structured information, authority, and content quality that improve discoverability.',
+      },
+      {
+        q: 'How is AI Search Optimisation (GEO / AEO) different from traditional SEO?',
+        a: 'Traditional SEO focuses on ranking pages in link-based search results, while AEO and GEO also structure clear answers, entity details, citations, and brand credibility so AI systems can accurately understand and reference your business.',
+      },
+      {
+        q: 'Does traditional SEO still matter for AI search platforms?',
+        a: 'Yes. Search crawlers, page indexing, loading speed, clear headings, and authentic reviews remain foundational signals used by AI-powered search experiences.',
+      },
+      {
+        q: 'What types of content help most with AI search visibility?',
+        a: 'Original service explanations, question-and-answer guides, local business pages, comparison tables, and genuine case studies that directly answer real customer queries.',
+      },
+      {
+        q: 'How do you track whether AI visibility is improving?',
+        a: 'We monitor a consistent set of customer prompts across ChatGPT Search, Perplexity, and Google AI experiences alongside organic traffic, Search Console impressions, and referral leads.',
+      },
+    ],
     closing: {
       title: 'Make your business discoverable in the AI-powered search era',
       paragraphs: [
@@ -1379,6 +1533,28 @@ export const SERVICE_GUIDES = {
         { title: 'Expecting immediate audience growth.', text: '' },
       ],
     },
+    faqs: [
+      {
+        q: 'Should we produce an audio-only podcast or a video podcast?',
+        a: 'Video podcasts offer great versatility because one session gives you a full Spotify/Apple audio episode, a full YouTube video episode, and vertical clips for Instagram Reels and Shorts.',
+      },
+      {
+        q: 'Do we need our own studio or recording equipment to start?',
+        a: 'No. We help plan the setup, studio or remote recording workflow, lighting, and microphone setup—or handle full production so you can focus on the conversation.',
+      },
+      {
+        q: 'How long should each podcast episode be?',
+        a: 'Most business and interview podcasts work best between 20 and 45 minutes—long enough for valuable insights without unnecessary filler.',
+      },
+      {
+        q: 'Does Bugs Creation handle editing, branding, and distribution too?',
+        a: 'Yes. We can manage cover artwork, intro/outro music, audio/video editing, subtitles, short promotional clips, and publishing across Spotify, Apple Podcasts, and YouTube.',
+      },
+      {
+        q: 'How often should we publish new episodes?',
+        a: 'Weekly or bi-weekly publishing works best because consistency helps build listener habits and platform momentum.',
+      },
+    ],
     closing: {
       title: 'How Bugs Creation Helps',
       paragraphs: [
@@ -1596,6 +1772,28 @@ export const SERVICE_GUIDES = {
         { title: 'Creating inconsistent designs across different brand materials.', text: '' },
       ],
     },
+    faqs: [
+      {
+        q: 'Do you provide print-ready files that any printing press can use?',
+        a: 'Yes. All final files are prepared in CMYK with proper bleed, trim marks, high-resolution assets, outlined fonts, and die-line layers ready for commercial printing.',
+      },
+      {
+        q: 'Can you design packaging if we do not have finalised box dimensions yet?',
+        a: 'We work with your product size and packaging vendor specifications—or help plan standard structural dimensions and die-lines—before finalising artwork.',
+      },
+      {
+        q: 'What product details should we prepare before starting label or box design?',
+        a: 'Product name, net weight/volume, ingredients or specifications, usage instructions, barcode/QR needs, and any mandatory regulatory text for your category.',
+      },
+      {
+        q: 'Should we review a physical sample before bulk printing?',
+        a: 'Always. Checking a printed proof helps verify colour accuracy, font readability, folding alignment, and material feel before committing to a full print run.',
+      },
+      {
+        q: 'Can you design both product packaging and matching print marketing materials?',
+        a: 'Yes. We design cohesive packaging alongside brochures, catalogues, business cards, menus, standees, and posters so every physical touchpoint matches.',
+      },
+    ],
     closing: {
       title: 'How Bugs Creation Helps',
       paragraphs: [
@@ -1810,6 +2008,28 @@ export const SERVICE_GUIDES = {
         { title: 'Publishing without reviewing the final output.', text: '' },
       ],
     },
+    faqs: [
+      {
+        q: 'What is the difference between motion graphics and live-action video production?',
+        a: 'Live-action production captures real people, products, and spaces on camera, while motion graphics animate text, logos, icons, and 2D/3D visuals. Combining both creates highly engaging explainers and ads.',
+      },
+      {
+        q: 'Can you write the script and storyboard before filming or animating?',
+        a: 'Yes. Every production starts with concept alignment, scriptwriting, and scene planning so visuals, voice-over, and pacing stay focused on your business goal.',
+      },
+      {
+        q: 'Do you deliver videos in formats suitable for Instagram Reels, YouTube, and websites?',
+        a: 'Yes. We can export tailored aspect ratios—vertical (9:16), square (1:1), and landscape (16:9)—complete with captions and custom thumbnails.',
+      },
+      {
+        q: 'Can you edit or upgrade footage we already recorded?',
+        a: 'Yes. If you already have raw footage or product clips, we can handle editing, colour grading, sound design, subtitles, and motion graphic overlays.',
+      },
+      {
+        q: 'How long does a typical commercial, reel batch, or 3D animation take?',
+        a: 'Short-form social edits typically take a few days, while full brand commercials, product shoots, or 3D product animations take 1 to 4 weeks depending on complexity.',
+      },
+    ],
     closing: {
       title: 'How Bugs Creation Helps',
       paragraphs: [
@@ -2061,6 +2281,28 @@ export const SERVICE_GUIDES = {
         { title: 'Neglecting website maintenance and updates.', text: '' },
       ],
     },
+    faqs: [
+      {
+        q: 'Should we choose a custom-coded website, WordPress, or Shopify?',
+        a: 'It depends on your goals. Custom React/Node builds shine for unique interactive experiences and web apps, WordPress fits content-rich business sites, and Shopify excels for fast-launching online stores.',
+      },
+      {
+        q: 'Will our website work smoothly on mobile phones as well as desktops?',
+        a: 'Yes. Every website we design and build is responsive across mobile, tablet, laptop, and desktop viewports with touch-friendly navigation and fast loading.',
+      },
+      {
+        q: 'Do you handle UI/UX design as well as full frontend and backend development?',
+        a: 'Yes. We handle everything from sitemap planning and UI/UX wireframes to frontend interfaces, backend APIs, forms, databases, and deployment.',
+      },
+      {
+        q: 'Are SEO basics and performance optimisation included at launch?',
+        a: 'Yes. We configure clean URLs, page titles, meta descriptions, semantic headings, asset optimisation, and HTTPS security before launch.',
+      },
+      {
+        q: 'Who owns the domain, code, and hosting after the website goes live?',
+        a: 'You do. We set up or deploy cleanly under your accounts and also offer ongoing maintenance, security monitoring, and feature updates when needed.',
+      },
+    ],
     closing: {
       title: 'How Bugs Creation Helps',
       paragraphs: [
@@ -2310,6 +2552,28 @@ export const SERVICE_GUIDES = {
         { title: 'Not planning maintenance and future updates.', text: '' },
       ],
     },
+    faqs: [
+      {
+        q: 'Should we build a native app or a cross-platform app (Flutter / React Native)?',
+        a: 'Cross-platform frameworks like Flutter or React Native let you launch on both Android and iOS from one shared codebase faster and more cost-effectively, while native builds suit specialised hardware-heavy apps.',
+      },
+      {
+        q: 'Can you design the app UI/UX prototype before we commit to full coding?',
+        a: 'Yes. Starting with user flows, wireframes, and interactive UI screens lets you validate the user experience and scope before development begins.',
+      },
+      {
+        q: 'Do you also build the backend, admin dashboard, and APIs?',
+        a: 'Yes. We build complete end-to-end systems including mobile or web interfaces, authentication, databases, REST APIs, payment gateways, and admin portals.',
+      },
+      {
+        q: 'Do you help publish the app on Google Play Store and Apple App Store?',
+        a: 'Yes. We assist with production builds, store screenshots, metadata preparation, and submission under your developer accounts.',
+      },
+      {
+        q: 'What happens after the application launches?',
+        a: 'We provide post-launch support covering bug fixes, OS compatibility updates, performance monitoring, and phased feature additions as user feedback comes in.',
+      },
+    ],
     closing: {
       title: 'How Bugs Creation Helps',
       paragraphs: [
