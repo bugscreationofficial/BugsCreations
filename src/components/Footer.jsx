@@ -1,6 +1,6 @@
 import React from 'react';
 import { Mail, Phone, MapPin } from 'lucide-react';
-import { FaFacebook, FaTwitter, FaInstagram, FaLinkedin } from 'react-icons/fa';
+import { FaFacebook, FaInstagram, FaLinkedin } from 'react-icons/fa';
 import BugsCreationLogo from './BugsCreationLogo';
 import styles from './Footer.module.css';
 
@@ -25,9 +25,8 @@ const Footer = ({ onOpenGuide }) => {
             </p>
             <div className={styles.socials}>
               <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Follow Bugs Creation on Facebook"><FaFacebook size={20} /></a>
-              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Follow Bugs Creation on Twitter"><FaTwitter size={20} /></a>
               <a href="https://www.instagram.com/bugscreationofficial?igsh=OTFkNnp0bTIwZHBr" target="_blank" rel="noopener noreferrer" aria-label="Follow Bugs Creation on Instagram"><FaInstagram size={20} /></a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Follow Bugs Creation on LinkedIn"><FaLinkedin size={20} /></a>
+              <a href="https://www.linkedin.com/company/bugscreation/posts/" target="_blank" rel="noopener noreferrer" aria-label="Follow Bugs Creation on LinkedIn"><FaLinkedin size={20} /></a>
             </div>
           </div>
 
