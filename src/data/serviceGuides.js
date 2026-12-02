@@ -46,6 +46,18 @@ export const SERVICE_GUIDES = {
         ['When it is missing', 'Good-looking design that says nothing', 'Strong ideas that look inconsistent and forgettable'],
       ],
     },
+    benefits: {
+      title: 'Benefits of Brand Strategy & Identity',
+      intro: 'A clear strategy paired with a consistent identity creates lasting commercial advantages:',
+      items: [
+        { title: 'Stronger recognition.', text: 'Consistent visuals, colours, and voice help customers recognise and recall your business immediately.' },
+        { title: 'Higher customer trust.', text: 'A cohesive, professional brand presence makes customers feel confident choosing you over unfamiliar alternatives.' },
+        { title: 'Clear differentiation.', text: 'Focused positioning sets your business apart from competitors so you do not compete on price alone.' },
+        { title: 'Consistent communication.', text: 'Shared brand guidelines keep every signboard, social post, invoice, and WhatsApp reply aligned.' },
+        { title: 'Faster marketing decisions.', text: 'When your audience, message, and visual rules are documented, campaigns launch faster with fewer revisions.' },
+        { title: 'Long-term brand equity.', text: 'Every campaign builds on the same foundation, compounding recognition and referrals as the business grows.' },
+      ],
+    },
     steps: {
       title: 'Five steps to build a brand that lasts',
       intro: 'You can build a strong brand in five steps, and you do not need a big budget to start.',
@@ -142,6 +154,18 @@ export const SERVICE_GUIDES = {
         ['Launch campaign', 'Create awareness and interest around a new business, product, or service.'],
       ],
     },
+    benefits: {
+      title: 'Benefits of Advertising Campaigns',
+      intro: 'Structured, goal-driven campaigns deliver clear advantages over one-off ads:',
+      items: [
+        { title: 'Targeted customer reach.', text: 'Connect with the right audience based on location, interests, and buying intent instead of broadcasting blindly.' },
+        { title: 'Clear and unified messaging.', text: 'Consistent creative concepts across channels reinforce one memorable message.' },
+        { title: 'Faster product and offer awareness.', text: 'Introduce new launches, seasonal offers, and promotions to thousands of potential buyers quickly.' },
+        { title: 'Higher enquiry and sales volume.', text: 'Purpose-built creatives and landing pages guide interested prospects toward taking action.' },
+        { title: 'Smarter budget control.', text: 'Planned media allocation lets you scale winning ads and reduce spend on underperforming placements.' },
+        { title: 'Measurable campaign learning.', text: 'Tracking impressions, clicks, and enquiries turns every campaign into actionable insights for future growth.' },
+      ],
+    },
     steps: {
       title: 'Five steps to build a successful advertising campaign',
       intro: 'You can build an effective campaign by following five steps.',
@@ -233,6 +257,18 @@ export const SERVICE_GUIDES = {
         ['Used in blogs, articles, guides, and educational posts.', 'Used in advertisements, landing pages, slogans, and promotional messages.'],
         ['Often focuses on providing useful information.', 'Often focuses on communicating value and benefits.'],
         ['Example: "Five ways to improve your fitness."', 'Example: "Join our fitness programme today."'],
+      ],
+    },
+    benefits: {
+      title: 'Benefits of Content & Copywriting',
+      intro: 'Strategic words help your business educate, persuade, and convert across every touchpoint:',
+      items: [
+        { title: 'Builds genuine customer trust.', text: 'Helpful articles, guides, and clear explanations position your business as a credible authority.' },
+        { title: 'Higher conversions and enquiries.', text: 'Persuasive headlines, benefits, and calls to action motivate readers to enquire, book, or buy.' },
+        { title: 'Stronger search visibility.', text: 'Well-structured SEO content helps customers find your products and services organically on search engines.' },
+        { title: 'Consistent brand voice.', text: 'A defined tone keeps your website, captions, emails, and brochures sounding unmistakably like your brand.' },
+        { title: 'Clearer product understanding.', text: 'Simple, customer-focused copy removes confusion and answers buying objections upfront.' },
+        { title: 'Long-term marketing assets.', text: 'Quality blogs, guides, and website pages continue attracting and converting visitors long after publication.' },
       ],
     },
     steps: {
@@ -332,6 +368,18 @@ export const SERVICE_GUIDES = {
         ['Can reach customers through search engines, websites, email, and other digital channels.', 'Reaches customers through social media platforms.'],
         ['Supports different stages of the customer journey.', 'Particularly useful for awareness, engagement, and community building.'],
         ['Example: A business uses Google Ads and email marketing to generate sales.', 'Example: A business uses Instagram reels to promote its products.'],
+      ],
+    },
+    benefits: {
+      title: 'Benefits of Digital & Social Media Marketing',
+      intro: 'An active, strategic digital presence strengthens visibility, engagement, and customer acquisition:',
+      items: [
+        { title: 'Wider online visibility.', text: 'Reach customers daily on the social networks and search channels where they already spend time.' },
+        { title: 'Direct customer engagement.', text: 'Respond to questions, comments, and messages in real time to build loyal relationships.' },
+        { title: 'Cost-effective promotion.', text: 'Target specific regions, interests, and demographics with flexible budgets compared to traditional mass media.' },
+        { title: 'Consistent website traffic and leads.', text: 'Combine organic posts, reels, SEO, and targeted ads to drive qualified visitors to your business.' },
+        { title: 'Stronger community trust.', text: 'Regular educational content, behind-the-scenes stories, and reviews keep your brand top of mind.' },
+        { title: 'Clear performance insights.', text: 'Platform analytics reveal which formats, topics, and channels generate the strongest customer response.' },
       ],
     },
     steps: {
@@ -450,6 +498,18 @@ export const SERVICE_GUIDES = {
         ],
       },
     ],
+    benefits: {
+      title: 'Benefits of Performance Marketing',
+      intro: 'Outcome-driven campaigns give businesses greater transparency, accountability, and ROI:',
+      items: [
+        { title: 'Measurable business outcomes.', text: 'Track exact clicks, leads, enquiries, app installs, and sales generated from every rupee spent.' },
+        { title: 'Real-time campaign optimisation.', text: 'Adjust audiences, keywords, creatives, and bids quickly based on live performance data.' },
+        { title: 'Higher budget efficiency.', text: 'Focus ad spend on high-converting audiences and pause underperforming placements early.' },
+        { title: 'Faster lead and sales generation.', text: 'Reach buyers actively searching or ready to act without waiting months for organic traction.' },
+        { title: 'Clear cost visibility.', text: 'Metrics like CPL, CPA, and ROAS help you understand true customer acquisition cost and profitability.' },
+        { title: 'Scalable growth.', text: 'Once a winning funnel and creative combination is proven, budgets can be scaled with confidence.' },
+      ],
+    },
     steps: {
       title: 'Five steps to build an effective performance marketing campaign',
       intro: 'You can build a performance-focused campaign by following five steps.',
@@ -718,6 +778,18 @@ export const SERVICE_GUIDES = {
         },
       },
     ],
+    benefits: {
+      title: 'Benefits of Ecommerce & Marketplace Marketing',
+      intro: 'Connecting store optimisation, marketplace visibility, and retention drives sustainable online revenue:',
+      items: [
+        { title: 'Higher product discoverability.', text: 'Optimised titles, keywords, and SEO help shoppers find your products on both Google and marketplaces.' },
+        { title: 'Stronger buyer confidence.', text: 'Clear descriptions, rich photography, videos, and genuine reviews reduce hesitation and returns.' },
+        { title: 'Multi-channel sales reach.', text: 'Selling on your own store alongside Amazon, Flipkart, or Meesho diversifies revenue and lowers single-platform risk.' },
+        { title: 'Improved conversion rates.', text: 'Smooth navigation, mobile-friendly product pages, and clean checkout flows turn more visitors into buyers.' },
+        { title: 'Higher repeat purchases.', text: 'Email, WhatsApp, and loyalty retention campaigns increase customer lifetime value beyond the first order.' },
+        { title: 'Profit-focused scaling.', text: 'Tracking ROAS, ACOS, margins, and returns ensures growth stays genuinely profitable.' },
+      ],
+    },
     steps: {
       title: 'Five steps to build an effective Ecommerce & Marketplace Marketing strategy',
       intro: 'You can build an effective ecommerce marketing strategy by following five steps.',
@@ -994,6 +1066,18 @@ export const SERVICE_GUIDES = {
         },
       },
     ],
+    benefits: {
+      title: 'Benefits of AI Search & ChatGPT Ranking',
+      intro: 'Structured, authoritative online visibility prepares your business for modern AI-driven discovery:',
+      items: [
+        { title: 'Greater AI discoverability.', text: 'Clear, crawlable content improves your likelihood of appearing in ChatGPT Search, Google AI Overviews, Perplexity, and Gemini.' },
+        { title: 'Accurate brand representation.', text: 'Consistent business details and schema help AI assistants describe your services, location, and expertise accurately.' },
+        { title: 'Stronger search and answer visibility.', text: 'Question-focused AEO and GEO content strengthens both traditional SEO and conversational search reach.' },
+        { title: 'Higher buyer trust before contact.', text: 'Credible reviews, case studies, and citations build confidence when prospects research recommendations.' },
+        { title: 'Improved local customer discovery.', text: 'Local AI optimisation connects your business with nearby customers asking for local recommendations.' },
+        { title: 'Future-ready digital presence.', text: 'Building genuine authority and technical clarity keeps your brand competitive as search behaviour evolves.' },
+      ],
+    },
     steps: {
       title: 'Five Steps to Build an Effective AI Search Optimisation Strategy',
       intro: 'Build a stronger foundation for AI and search visibility in five steps:',
@@ -1240,6 +1324,18 @@ export const SERVICE_GUIDES = {
         ],
       },
     ],
+    benefits: {
+      title: 'Benefits of Podcast Production',
+      intro: 'A consistent audio and video podcast gives your brand a deep, engaging voice:',
+      items: [
+        { title: 'Establishes thought leadership.', text: 'Long-form discussions and expert interviews showcase your knowledge and industry authority.' },
+        { title: 'Builds deeper audience trust.', text: 'Hearing real voices and watching authentic conversations creates stronger connection than text ads alone.' },
+        { title: 'Multi-platform content engine.', text: 'One recording session produces full audio episodes, YouTube videos, and dozens of short social reels.' },
+        { title: 'Valuable networking opportunities.', text: 'Inviting clients, founders, and industry guests builds meaningful business relationships.' },
+        { title: 'High audience attention.', text: 'Listeners engage with episodes for 20–45+ minutes while commuting, working, or learning.' },
+        { title: 'Long-lasting discoverability.', text: 'Published episodes continue attracting new listeners and subscribers across Spotify, Apple Podcasts, and YouTube.' },
+      ],
+    },
     steps: {
       title: 'Five Steps to Create a Podcast',
       intro: 'Launch and grow a show in five structured steps:',
@@ -1445,6 +1541,18 @@ export const SERVICE_GUIDES = {
         { label: 'Brand consistency', text: 'All packaging and print materials should follow a consistent identity.' },
       ],
     },
+    benefits: {
+      title: 'Benefits of Packaging & Print Design',
+      intro: 'Thoughtful physical design elevates product perception and real-world brand communication:',
+      items: [
+        { title: 'Instant shelf and unboxing impact.', text: 'Distinctive packaging helps your product stand out in stores and creates a memorable customer experience.' },
+        { title: 'Clearer product communication.', text: 'Well-structured labels present benefits, ingredients, usage instructions, and compliance details cleanly.' },
+        { title: 'Stronger brand recall.', text: 'Consistent colours, typography, and logos across boxes, cards, brochures, and standees reinforce identity.' },
+        { title: 'Higher perceived product value.', text: 'Quality materials, finishing, and layout justify premium pricing and build instant buyer confidence.' },
+        { title: 'Error-free print production.', text: 'Proper CMYK colour, resolution, bleed, trim, and die-lines prevent costly printing mistakes.' },
+        { title: 'Effective offline marketing.', text: 'Well-designed catalogues, flyers, menus, and exhibition graphics support sales teams and retail spaces.' },
+      ],
+    },
     steps: {
       title: 'Five Steps to Create Packaging & Print Designs',
       intro: 'Follow these five steps from concept to print-ready delivery:',
@@ -1644,6 +1752,18 @@ export const SERVICE_GUIDES = {
         { label: 'Colour grading', text: 'Establishes the visual mood and consistency.' },
         { label: 'Storytelling', text: 'Keeps the video meaningful and engaging.' },
         { label: 'Pacing', text: 'Controls how quickly scenes and information are presented.' },
+      ],
+    },
+    benefits: {
+      title: 'Benefits of Motion, Video & Production',
+      intro: 'High-impact video and motion graphics capture attention faster and explain value more clearly:',
+      items: [
+        { title: 'Higher audience engagement.', text: 'Dynamic visuals, storytelling, and sound hold viewer attention far longer than static posts.' },
+        { title: 'Clearer product explanations.', text: 'Demos, 2D/3D animations, and explainer videos simplify complex features in seconds.' },
+        { title: 'Stronger ad and social performance.', text: 'Thumb-stopping reels, commercial spots, and motion ads improve click-through and conversion rates.' },
+        { title: 'Elevated brand perception.', text: 'Crisp lighting, colour grading, and clean sound design give your business a polished, credible look.' },
+        { title: 'Platform-ready versatility.', text: 'Assets can be tailored into vertical, square, and landscape cuts for YouTube, Instagram, websites, and events.' },
+        { title: 'Memorable emotional connection.', text: 'Visual storytelling helps customers connect with your brand message and remember it longer.' },
       ],
     },
     steps: {
@@ -1884,6 +2004,18 @@ export const SERVICE_GUIDES = {
         ],
       },
     ],
+    benefits: {
+      title: 'Benefits of Web & Digital Experience',
+      intro: 'A fast, well-crafted website or web platform works as your 24/7 digital storefront and growth hub:',
+      items: [
+        { title: 'Stronger first impression and credibility.', text: 'A modern, responsive interface reassures visitors that your business is trustworthy and professional.' },
+        { title: 'More enquiries and conversions.', text: 'Clear user journeys, persuasive layouts, and frictionless forms turn visitors into leads or customers.' },
+        { title: 'Seamless mobile and desktop usability.', text: 'Responsive UX ensures every visitor can browse, book, or buy smoothly on any screen size.' },
+        { title: 'Faster performance and better SEO.', text: 'Clean code, optimised assets, and structured pages improve Core Web Vitals and search visibility.' },
+        { title: 'Streamlined business operations.', text: 'Booking systems, customer portals, and dashboards automate manual workflows and save staff time.' },
+        { title: 'Reliable security and scalability.', text: 'HTTPS, secure authentication, backups, and ongoing maintenance protect data as your business grows.' },
+      ],
+    },
     steps: {
       title: 'Five Steps to Build a Professional Website',
       intro: 'Follow these five steps from discovery to launch and ongoing support:',
@@ -2121,6 +2253,18 @@ export const SERVICE_GUIDES = {
         ],
       },
     ],
+    benefits: {
+      title: 'Benefits of App Design & Development',
+      intro: 'Custom mobile and software applications unlock deeper customer engagement and operational efficiency:',
+      items: [
+        { title: 'Direct customer access on mobile.', text: 'Stay on your customers’ home screens with instant access to bookings, orders, and support.' },
+        { title: 'Higher engagement and retention.', text: 'Smooth UX, personalised accounts, and timely push notifications keep users coming back.' },
+        { title: 'Automated business workflows.', text: 'Replace manual spreadsheets and repetitive tasks with connected dashboards, APIs, and databases.' },
+        { title: 'Seamless payments and subscriptions.', text: 'Integrated checkout and account systems make recurring orders and bookings effortless.' },
+        { title: 'Scalable architecture.', text: 'Clean frontend, backend, and database design lets your app handle growing users and new features smoothly.' },
+        { title: 'Long-term competitive advantage.', text: 'A tailored application delivers a unique digital service that sets your business apart.' },
+      ],
+    },
     steps: {
       title: 'Five Steps to Develop a Professional Application',
       intro: 'Follow these five structured phases from discovery to launch and ongoing updates:',

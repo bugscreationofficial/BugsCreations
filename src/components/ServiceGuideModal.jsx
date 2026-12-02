@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, AlertCircle, ArrowUpRight } from 'lucide-react';
+import { X, AlertCircle, CheckCircle2, ArrowUpRight } from 'lucide-react';
 import { SERVICE_GUIDES } from '../data/serviceGuides';
 import styles from './ServiceGuideModal.module.css';
 
@@ -228,6 +228,28 @@ const ServiceGuideModal = ({ guideKey, onClose, onStartProject }) => {
                       </li>
                     ))}
                   </ul>
+                </section>
+              )}
+
+              {/* Benefits Block */}
+              {guide.benefits && (
+                <section className={styles.sectionBlock}>
+                  <div className={styles.blockHeader}>
+                    <h3 className={styles.sectionTitle}>{guide.benefits.title}</h3>
+                    {guide.benefits.intro && (
+                      <p className={styles.sectionIntro}>{guide.benefits.intro}</p>
+                    )}
+                  </div>
+                  <div className={styles.benefitsGrid}>
+                    {guide.benefits.items.map((item) => (
+                      <div key={item.title} className={styles.benefitItem}>
+                        <CheckCircle2 size={18} className={styles.benefitIcon} aria-hidden="true" />
+                        <p>
+                          <strong>{item.title}</strong> {item.text}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
                 </section>
               )}
 

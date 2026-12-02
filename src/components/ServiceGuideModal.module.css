@@ -377,6 +377,39 @@
   color: #ffffff;
 }
 
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.benefitsGrid > :last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.benefitItem {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  background: rgba(34, 197, 94, 0.05);
+  border: 1px solid rgba(34, 197, 94, 0.2);
+  border-radius: 14px;
+  padding: 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d4d4d4;
+}
+
+.benefitIcon {
+  color: #4ade80;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.benefitItem strong {
+  color: #ffffff;
+}
+
 .mistakesGrid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -470,6 +503,7 @@
   }
 
   .twoCol,
+  .benefitsGrid,
   .mistakesGrid,
   .detailListGrid,
   .partsGrid,
