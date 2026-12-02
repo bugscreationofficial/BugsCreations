@@ -3,16 +3,19 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X } from 'lucide-react';
 import styles from './ContactModal.module.css';
 
-const ContactModal = ({ isOpen, onClose }) => {
+const ContactModal = ({ isOpen, onClose, initialService = '' }) => {
   const [formData, setFormData] = useState({
     name: '',
     businessName: '',
-    service: '',
+    service: initialService,
     message: ''
   });
 
-  // Prevent scrolling when modal is open
+  // Sync preselected service and prevent scrolling when modal is open
   useEffect(() => {
+    if (isOpen && initialService) {
+      setFormData(prev => ({ ...prev, service: initialService }));
+    }
     if (isOpen) {
       document.body.style.overflow = 'hidden';
     } else {
@@ -21,7 +24,7 @@ const ContactModal = ({ isOpen, onClose }) => {
     return () => {
       document.body.style.overflow = 'unset';
     };
-  }, [isOpen]);
+  }, [isOpen, initialService]);
 
   const handleChange = (e) => {
     const { name, value } = e.target;

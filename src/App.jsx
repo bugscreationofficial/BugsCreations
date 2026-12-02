@@ -8,10 +8,13 @@ import Services from './components/Services';
 import Audience from './components/Audience';
 import Footer from './components/Footer';
 import ContactModal from './components/ContactModal';
+import ServiceGuideModal from './components/ServiceGuideModal';
 import Preloader from './components/Preloader';
 
 function App() {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
+  const [preselectedService, setPreselectedService] = useState('');
+  const [activeGuideKey, setActiveGuideKey] = useState(null);
   const [prefersReducedMotion] = useState(() =>
     typeof window !== 'undefined' &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -19,6 +22,11 @@ function App() {
   const [isIntroDone, setIsIntroDone] = useState(prefersReducedMotion);
   const [isLogoDocked, setIsLogoDocked] = useState(prefersReducedMotion);
   const headerLogoRef = useRef(null);
+
+  const openContactModal = (service = '') => {
+    setPreselectedService(service);
+    setIsContactModalOpen(true);
+  };
 
   useEffect(() => {
     if (!isIntroDone) {
@@ -41,23 +49,35 @@ function App() {
         />
       )}
       <Header
-        openContactModal={() => setIsContactModalOpen(true)}
+        openContactModal={() => openContactModal()}
         logoRef={headerLogoRef}
         isLogoDocked={isLogoDocked}
       />
       <main>
         <Hero
-          openContactModal={() => setIsContactModalOpen(true)}
+          openContactModal={() => openContactModal()}
           isReady={isIntroDone}
         />
         <Marquee />
         <Manifesto />
         <About />
-        <Services />
-        <Audience openContactModal={() => setIsContactModalOpen(true)} />
+        <Services onOpenGuide={(key) => setActiveGuideKey(key)} />
+        <Audience openContactModal={() => openContactModal()} />
       </main>
-      <Footer />
-      <ContactModal isOpen={isContactModalOpen} onClose={() => setIsContactModalOpen(false)} />
+      <Footer onOpenGuide={(key) => setActiveGuideKey(key)} />
+      <ServiceGuideModal
+        guideKey={activeGuideKey}
+        onClose={() => setActiveGuideKey(null)}
+        onStartProject={(service) => openContactModal(service)}
+      />
+      <ContactModal
+        isOpen={isContactModalOpen}
+        initialService={preselectedService}
+        onClose={() => {
+          setIsContactModalOpen(false);
+          setPreselectedService('');
+        }}
+      />
     </>
   );
 }

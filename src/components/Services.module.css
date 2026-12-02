@@ -118,11 +118,32 @@
   flex-grow: 1;
 }
 
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.readMore {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--card-accent);
+  margin-right: auto;
+  opacity: 0.85;
+  transition: opacity 0.3s;
+}
+
+.card:hover .readMore {
+  opacity: 1;
+}
+
 .cardArrow {
   font-size: 24px;
   color: var(--text-muted);
   transition: all 0.3s;
-  align-self: flex-end;
 }
 
 .card:hover .cardArrow {

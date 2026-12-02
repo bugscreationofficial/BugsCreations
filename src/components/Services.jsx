@@ -16,9 +16,10 @@ import {
   ChevronDown, 
   ChevronUp 
 } from 'lucide-react';
+import { SERVICE_GUIDES } from '../data/serviceGuides';
 import styles from './Services.module.css';
 
-const Services = () => {
+const Services = ({ onOpenGuide }) => {
   const [showAll, setShowAll] = useState(false);
 
   const services = [
@@ -137,25 +138,45 @@ const Services = () => {
 
         <div className={styles.grid}>
           <AnimatePresence mode="sync">
-            {visibleServices.map((s, i) => (
-              <motion.div
-                key={s.title}
-                className={styles.card}
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, y: 20 }}
-                transition={{ duration: 0.4, delay: (i % 6) * 0.06 }}
-                style={{ '--card-accent': s.color }}
-              >
-                <div className={styles.cardTop}>
-                  <div className={styles.iconBox}>{s.icon}</div>
-                  <span className={styles.tag}>{s.tag}</span>
-                </div>
-                <h3 className={styles.cardTitle}>{s.title}</h3>
-                <p className={styles.cardDesc}>{s.desc}</p>
-                <div className={styles.cardArrow}>→</div>
-              </motion.div>
-            ))}
+            {visibleServices.map((s, i) => {
+              const hasGuide = Boolean(SERVICE_GUIDES[s.title]);
+              return (
+                <motion.div
+                  key={s.title}
+                  className={styles.card}
+                  initial={{ opacity: 0, y: 30 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: 20 }}
+                  transition={{ duration: 0.4, delay: (i % 6) * 0.06 }}
+                  style={{ '--card-accent': s.color }}
+                  onClick={hasGuide && onOpenGuide ? () => onOpenGuide(s.title) : undefined}
+                  role={hasGuide ? "button" : undefined}
+                  tabIndex={hasGuide ? 0 : undefined}
+                  aria-label={hasGuide ? `Read ${s.title} details` : undefined}
+                  onKeyDown={
+                    hasGuide && onOpenGuide
+                      ? (e) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            onOpenGuide(s.title);
+                          }
+                        }
+                      : undefined
+                  }
+                >
+                  <div className={styles.cardTop}>
+                    <div className={styles.iconBox}>{s.icon}</div>
+                    <span className={styles.tag}>{s.tag}</span>
+                  </div>
+                  <h3 className={styles.cardTitle}>{s.title}</h3>
+                  <p className={styles.cardDesc}>{s.desc}</p>
+                  <div className={styles.cardFooter}>
+                    {hasGuide && <span className={styles.readMore}>Read Guide</span>}
+                    <div className={styles.cardArrow}>→</div>
+                  </div>
+                </motion.div>
+              );
+            })}
           </AnimatePresence>
         </div>
 

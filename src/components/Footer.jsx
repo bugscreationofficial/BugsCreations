@@ -4,7 +4,7 @@ import { FaFacebook, FaTwitter, FaInstagram, FaLinkedin } from 'react-icons/fa';
 import BugsCreationLogo from './BugsCreationLogo';
 import styles from './Footer.module.css';
 
-const Footer = () => {
+const Footer = ({ onOpenGuide }) => {
   return (
     <footer className={styles.footer} id="contact">
       <div className={`container`}>
@@ -46,10 +46,58 @@ const Footer = () => {
           <div className={styles.linksCol}>
             <h4>Expertise</h4>
             <ul>
-              <li><a href="#services">Brand Strategy</a></li>
-              <li><a href="#services">UI/UX Design</a></li>
-              <li><a href="#services">Performance Ads</a></li>
-              <li><a href="#services">Video Production</a></li>
+              <li>
+                <a
+                  href="#services"
+                  onClick={(e) => {
+                    if (onOpenGuide) {
+                      e.preventDefault();
+                      onOpenGuide('Brand Strategy & Identity');
+                    }
+                  }}
+                >
+                  Brand Strategy
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  onClick={(e) => {
+                    if (onOpenGuide) {
+                      e.preventDefault();
+                      onOpenGuide('Web & Digital Experience');
+                    }
+                  }}
+                >
+                  UI/UX Design
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  onClick={(e) => {
+                    if (onOpenGuide) {
+                      e.preventDefault();
+                      onOpenGuide('Performance Marketing');
+                    }
+                  }}
+                >
+                  Performance Ads
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  onClick={(e) => {
+                    if (onOpenGuide) {
+                      e.preventDefault();
+                      onOpenGuide('Motion, Video & Production');
+                    }
+                  }}
+                >
+                  Video Production
+                </a>
+              </li>
             </ul>
           </div>
 
