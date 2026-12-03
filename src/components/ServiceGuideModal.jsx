@@ -1,6 +1,6 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, AlertCircle, CheckCircle2, ChevronDown, ArrowUpRight } from 'lucide-react';
+import { ArrowLeft, AlertCircle, CheckCircle2, ChevronDown, ArrowUpRight } from 'lucide-react';
 import { SERVICE_GUIDES } from '../data/serviceGuides';
 import styles from './ServiceGuideModal.module.css';
 
@@ -8,9 +8,13 @@ const ServiceGuideModal = ({ guideKey, onClose, onStartProject }) => {
   const guide = guideKey ? SERVICE_GUIDES[guideKey] : null;
   const isOpen = Boolean(guide);
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
+  const pageRef = useRef(null);
 
   useEffect(() => {
     setOpenFaqIndex(0);
+    if (pageRef.current) {
+      pageRef.current.scrollTop = 0;
+    }
   }, [guideKey]);
 
   useEffect(() => {
@@ -35,43 +39,58 @@ const ServiceGuideModal = ({ guideKey, onClose, onStartProject }) => {
   return (
     <AnimatePresence>
       {guide && (
-        <div className={styles.modalOverlay}>
-          <motion.div
-            className={styles.backdrop}
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            onClick={onClose}
-          />
-          <motion.div
-            className={styles.modalContent}
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="service-guide-modal-title"
-            initial={{ opacity: 0, y: 40, scale: 0.96 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 20, scale: 0.96 }}
-            transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-          >
-            <div className={styles.modalHeader}>
-              <div className={styles.headerMeta}>
-                <span className={styles.badge}>{guide.badge}</span>
-                <h2 className={styles.title} id="service-guide-modal-title">
-                  {guide.titleLead}{' '}
-                  <span className={styles.highlight}>{guide.titleHighlight}</span>
-                </h2>
-              </div>
+        <motion.div
+          ref={pageRef}
+          className={styles.fullPage}
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="service-guide-modal-title"
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: 16 }}
+          transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
+        >
+          <div className={styles.topGlow} aria-hidden="true" />
+
+          {/* Sticky Full-Page Top Navigation */}
+          <header className={styles.topBar}>
+            <div className={styles.topBarInner}>
               <button
                 type="button"
-                className={styles.closeBtn}
+                className={styles.backBtn}
                 onClick={onClose}
-                aria-label={`Close ${guide.serviceName} details`}
+                aria-label="Back to services"
               >
-                <X size={22} />
+                <ArrowLeft size={18} />
+                <span>Back to Services</span>
+              </button>
+
+              <button
+                type="button"
+                className={styles.topCtaBtn}
+                onClick={() => {
+                  onClose();
+                  if (onStartProject) {
+                    onStartProject(guide.serviceName);
+                  }
+                }}
+              >
+                <span>Start Project</span>
+                <ArrowUpRight size={16} />
               </button>
             </div>
+          </header>
 
-            <div className={styles.scrollBody}>
+          {/* Full-Page Hero Header */}
+          <div className={styles.pageHero}>
+            <span className={styles.badge}>{guide.badge}</span>
+            <h1 className={styles.title} id="service-guide-modal-title">
+              {guide.titleLead}{' '}
+              <span className={styles.highlight}>{guide.titleHighlight}</span>
+            </h1>
+          </div>
+
+          <div className={styles.scrollBody}>
               {/* Overview cards (single full-width or two-column grid) */}
               {guide.overviewCard && (
                 <section className={styles.sectionCard}>
@@ -388,8 +407,7 @@ const ServiceGuideModal = ({ guideKey, onClose, onStartProject }) => {
                 </div>
               </section>
             </div>
-          </motion.div>
-        </div>
+        </motion.div>
       )}
     </AnimatePresence>
   );
