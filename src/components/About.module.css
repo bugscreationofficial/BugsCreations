@@ -125,6 +125,7 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
+  container-type: inline-size;
 }
 
 .orbOne, .orbTwo, .orbThree {
@@ -178,19 +179,22 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 20px;
+  flex-wrap: wrap;
+  gap: clamp(6px, 1.5vw, 20px);
   font-family: var(--font-heading);
-  font-size: clamp(16px, 4vw, 48px);
+  font-size: clamp(11px, 3.2vw, 44px);
+  font-size: clamp(11px, 3.5cqw, 44px);
   font-weight: 800;
   text-transform: uppercase;
-  letter-spacing: clamp(1px, 0.3vw, 4px);
+  letter-spacing: clamp(0.5px, 0.25vw, 3.5px);
   color: rgba(255, 255, 255, 0.9);
   z-index: 1;
   text-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
-  padding: 0 16px;
+  padding: 0 20px;
   width: 100%;
+  max-width: 100%;
   text-align: center;
-  white-space: nowrap;
+  line-height: 1.25;
 }
 
 .textOverlay span:nth-child(2) {
@@ -249,10 +253,11 @@
   }
 
   .textOverlay {
-    font-size: clamp(14px, 4.5vw, 24px);
+    font-size: clamp(11px, 3.4vw, 22px);
+    font-size: clamp(11px, 3.6cqw, 22px);
     gap: 8px;
-    letter-spacing: 1px;
-    padding: 0 12px;
+    letter-spacing: 0.8px;
+    padding: 0 16px;
   }
 
   .orbOne {
@@ -283,9 +288,11 @@
 /* === VERY SMALL SCREENS === */
 @media (max-width: 400px) {
   .textOverlay {
-    font-size: 13px;
+    font-size: clamp(10.5px, 3.3vw, 13px);
+    font-size: clamp(10.5px, 3.5cqw, 13px);
     gap: 6px;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.4px;
+    padding: 0 12px;
   }
 
   .heading {
