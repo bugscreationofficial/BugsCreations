@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, Phone, MapPin, ArrowUpRight } from 'lucide-react';
 import { FaFacebook, FaInstagram, FaLinkedin } from 'react-icons/fa';
 import BugsCreationLogo from './BugsCreationLogo';
 import styles from './Footer.module.css';
@@ -121,6 +121,46 @@ const Footer = ({ onOpenGuide }) => {
               <MapPin size={16} />
               <span>Soya Arcade, Valiyangadi, Cherooty Road, Kozhikode, Kerala 673001</span>
             </a>
+          </div>
+        </div>
+
+        {/* Embedded Location Map */}
+        <div className={styles.locationSection}>
+          <div className={styles.locationCard}>
+            <div className={styles.locationInfo}>
+              <span className={styles.locationBadge}>
+                <span className={styles.locationDot} aria-hidden="true" />
+                Visit Our Studio
+              </span>
+              <h3 className={styles.locationTitle}>
+                Find Us in <span className={styles.green}>Kozhikode.</span>
+              </h3>
+              <p className={styles.locationAddress}>
+                Soya Arcade, Valiyangadi, Cherooty Road, Kozhikode, Kerala 673001
+              </p>
+              <a
+                href="https://share.google/8JEi0RqhFtCE23e6J"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.directionsBtn}
+                aria-label="Open Bugs Creation location in Google Maps"
+              >
+                <span>Get Directions</span>
+                <ArrowUpRight size={16} />
+              </a>
+            </div>
+
+            <div className={styles.mapFrameWrap}>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3913.159145391861!2d75.77446731171675!3d11.24970075023729!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba6597c581e7f49%3A0x37d9f94b9a3c4e8!2sBugscreation!5e0!3m2!1sen!2sin!4v1796361544750!5m2!1sen!2sin"
+                title="Bugs Creation Location on Google Maps"
+                className={styles.mapIframe}
+                allowFullScreen=""
+                loading="lazy"
+                referrerPolicy="strict-origin-when-cross-origin"
+              />
+              <div className={styles.mapVignette} aria-hidden="true" />
+            </div>
           </div>
         </div>
 
