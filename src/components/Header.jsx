@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import BugsCreationLogo from './BugsCreationLogo';
 import styles from './Header.module.css';
 
-const Header = ({ openContactModal, logoRef, isLogoDocked = true }) => {
+const Header = ({ openContactModal, openContactPage, logoRef, isLogoDocked = true }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -38,7 +38,17 @@ const Header = ({ openContactModal, logoRef, isLogoDocked = true }) => {
 
         <nav className={styles.desktopNav}>
           {navLinks.map((link) => (
-            <a key={link.name} href={link.href} className={styles.navLink}>
+            <a
+              key={link.name}
+              href={link.href}
+              className={styles.navLink}
+              onClick={(e) => {
+                if (link.name === 'Contact' && openContactPage) {
+                  e.preventDefault();
+                  openContactPage();
+                }
+              }}
+            >
               {link.name}
             </a>
           ))}
@@ -72,7 +82,13 @@ const Header = ({ openContactModal, logoRef, isLogoDocked = true }) => {
                 key={link.name}
                 href={link.href}
                 className={styles.mobileLink}
-                onClick={() => setMobileMenuOpen(false)}
+                onClick={(e) => {
+                  setMobileMenuOpen(false);
+                  if (link.name === 'Contact' && openContactPage) {
+                    e.preventDefault();
+                    openContactPage();
+                  }
+                }}
                 initial={{ opacity: 0, x: -30 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ delay: 0.1 + i * 0.08 }}

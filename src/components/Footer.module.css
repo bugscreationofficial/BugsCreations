@@ -22,7 +22,7 @@
 
 .grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  grid-template-columns: 2fr 1fr 1fr;
   gap: 40px;
   padding-bottom: 80px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.04);
@@ -73,7 +73,7 @@
   border-color: var(--brand-red);
 }
 
-.linksCol h4, .contactCol h4 {
+.linksCol h4 {
   font-size: 13px;
   font-weight: 600;
   text-transform: uppercase;
@@ -98,144 +98,6 @@
   color: var(--brand-red);
 }
 
-.contactItem {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  color: var(--text-secondary);
-  font-size: 14px;
-  margin-bottom: 14px;
-  word-break: break-word;
-  text-decoration: none;
-  line-height: 1.5;
-  transition: color 0.3s ease;
-}
-
-.contactItem:hover {
-  color: var(--text-primary);
-}
-
-.contactItem svg {
-  color: var(--brand-red);
-  flex-shrink: 0;
-  margin-top: 3px;
-}
-
-.locationSection {
-  padding: 48px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
-}
-
-.locationCard {
-  display: grid;
-  grid-template-columns: 1fr 1.65fr;
-  background: var(--bg-card, #111111);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.45);
-}
-
-.locationInfo {
-  padding: 36px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 14px;
-  background: linear-gradient(145deg, rgba(226, 26, 34, 0.08) 0%, rgba(17, 17, 17, 0.96) 60%);
-  border-right: 1px solid rgba(255, 255, 255, 0.06);
-}
-
-.locationBadge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 11px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  color: var(--text-secondary);
-  padding: 5px 12px;
-  border-radius: 100px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  background: rgba(255, 255, 255, 0.03);
-}
-
-.locationDot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--brand-red);
-  box-shadow: 0 0 10px var(--brand-red);
-}
-
-.locationTitle {
-  font-family: var(--font-heading);
-  font-size: clamp(24px, 3vw, 32px);
-  font-weight: 700;
-  line-height: 1.15;
-  color: var(--text-primary);
-}
-
-.locationAddress {
-  font-size: 14.5px;
-  line-height: 1.65;
-  color: var(--text-secondary);
-  max-width: 340px;
-}
-
-.directionsBtn {
-  margin-top: 6px;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: var(--brand-red);
-  color: #ffffff;
-  padding: 11px 22px;
-  border-radius: 100px;
-  font-size: 13px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.8px;
-  transition: all 0.3s ease;
-}
-
-.directionsBtn:hover {
-  background: #ff2e37;
-  transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(226, 26, 34, 0.35);
-}
-
-.mapFrameWrap {
-  position: relative;
-  width: 100%;
-  height: 340px;
-  background: #0d0d0d;
-  overflow: hidden;
-}
-
-.mapIframe {
-  display: block;
-  width: 100%;
-  height: calc(100% + 360px);
-  margin-top: -180px;
-  border: 0;
-  filter: invert(92%) hue-rotate(180deg) saturate(0.68) contrast(95%) brightness(0.9);
-  transition: filter 0.35s ease;
-}
-
-.mapFrameWrap:hover .mapIframe {
-  filter: invert(90%) hue-rotate(180deg) saturate(0.8) contrast(96%) brightness(0.95);
-}
-
-.mapVignette {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  box-shadow: inset 0 0 28px rgba(0, 0, 0, 0.6);
-}
-
 .bottom {
   display: flex;
   justify-content: space-between;
@@ -255,17 +117,8 @@
 /* === TABLET === */
 @media (max-width: 1024px) {
   .grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1.5fr 1fr 1fr;
     gap: 40px 24px;
-  }
-
-  .locationCard {
-    grid-template-columns: 1fr;
-  }
-
-  .locationInfo {
-    border-right: none;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
   }
 }
 
@@ -295,28 +148,12 @@
     font-size: 14px;
   }
 
-  .linksCol h4, .contactCol h4 {
+  .linksCol h4 {
     margin-bottom: 16px;
   }
 
   .linksCol a {
     font-size: 14px;
-  }
-
-  .contactItem {
-    font-size: 13px;
-  }
-
-  .locationSection {
-    padding: 36px 0;
-  }
-
-  .locationInfo {
-    padding: 26px 22px;
-  }
-
-  .mapFrameWrap {
-    height: 260px;
   }
 
   .bottom {

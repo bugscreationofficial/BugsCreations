@@ -8,11 +8,13 @@ import Services from './components/Services';
 import Audience from './components/Audience';
 import Footer from './components/Footer';
 import ContactModal from './components/ContactModal';
+import ContactPage from './components/ContactPage';
 import ServiceGuideModal from './components/ServiceGuideModal';
 import Preloader from './components/Preloader';
 
 function App() {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
+  const [isContactPageOpen, setIsContactPageOpen] = useState(false);
   const [preselectedService, setPreselectedService] = useState('');
   const [activeGuideKey, setActiveGuideKey] = useState(null);
   const [prefersReducedMotion] = useState(() =>
@@ -50,6 +52,7 @@ function App() {
       )}
       <Header
         openContactModal={() => openContactModal()}
+        openContactPage={() => setIsContactPageOpen(true)}
         logoRef={headerLogoRef}
         isLogoDocked={isLogoDocked}
       />
@@ -64,7 +67,14 @@ function App() {
         <Services onOpenGuide={(key) => setActiveGuideKey(key)} />
         <Audience openContactModal={() => openContactModal()} />
       </main>
-      <Footer onOpenGuide={(key) => setActiveGuideKey(key)} />
+      <Footer
+        onOpenGuide={(key) => setActiveGuideKey(key)}
+        onOpenContactPage={() => setIsContactPageOpen(true)}
+      />
+      <ContactPage
+        isOpen={isContactPageOpen}
+        onClose={() => setIsContactPageOpen(false)}
+      />
       <ServiceGuideModal
         guideKey={activeGuideKey}
         onClose={() => setActiveGuideKey(null)}
