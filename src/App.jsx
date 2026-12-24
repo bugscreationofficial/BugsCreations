@@ -43,7 +43,7 @@ function App() {
     if (!isIntroDone || hasAutoOpenedGrowthRef.current) return undefined;
 
     const elapsed = mountTimeRef.current ? Date.now() - mountTimeRef.current : 0;
-    const delay = Math.max(900, 3500 - elapsed);
+    const delay = Math.max(2500, 7000 - elapsed);
 
     const timer = setTimeout(() => {
       if (!hasAutoOpenedGrowthRef.current && !hasOtherModalOpenRef.current) {
