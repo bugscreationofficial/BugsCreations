@@ -9,12 +9,14 @@ import Audience from './components/Audience';
 import Footer from './components/Footer';
 import ContactModal from './components/ContactModal';
 import ContactPage from './components/ContactPage';
+import GrowthInquiryModal from './components/GrowthInquiryModal';
 import ServiceGuideModal from './components/ServiceGuideModal';
 import Preloader from './components/Preloader';
 
 function App() {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
   const [isContactPageOpen, setIsContactPageOpen] = useState(false);
+  const [isGrowthPopupOpen, setIsGrowthPopupOpen] = useState(false);
   const [preselectedService, setPreselectedService] = useState('');
   const [activeGuideKey, setActiveGuideKey] = useState(null);
   const [prefersReducedMotion] = useState(() =>
@@ -24,6 +26,34 @@ function App() {
   const [isIntroDone, setIsIntroDone] = useState(prefersReducedMotion);
   const [isLogoDocked, setIsLogoDocked] = useState(prefersReducedMotion);
   const headerLogoRef = useRef(null);
+  const mountTimeRef = useRef(null);
+  const hasAutoOpenedGrowthRef = useRef(false);
+  const hasOtherModalOpenRef = useRef(false);
+
+  useEffect(() => {
+    mountTimeRef.current = Date.now();
+  }, []);
+
+  useEffect(() => {
+    hasOtherModalOpenRef.current =
+      isContactModalOpen || isContactPageOpen || Boolean(activeGuideKey);
+  }, [isContactModalOpen, isContactPageOpen, activeGuideKey]);
+
+  useEffect(() => {
+    if (!isIntroDone || hasAutoOpenedGrowthRef.current) return undefined;
+
+    const elapsed = mountTimeRef.current ? Date.now() - mountTimeRef.current : 0;
+    const delay = Math.max(900, 3500 - elapsed);
+
+    const timer = setTimeout(() => {
+      if (!hasAutoOpenedGrowthRef.current && !hasOtherModalOpenRef.current) {
+        hasAutoOpenedGrowthRef.current = true;
+        setIsGrowthPopupOpen(true);
+      }
+    }, delay);
+
+    return () => clearTimeout(timer);
+  }, [isIntroDone]);
 
   const openContactModal = (service = '') => {
     setPreselectedService(service);
@@ -87,6 +117,10 @@ function App() {
           setIsContactModalOpen(false);
           setPreselectedService('');
         }}
+      />
+      <GrowthInquiryModal
+        isOpen={isGrowthPopupOpen}
+        onClose={() => setIsGrowthPopupOpen(false)}
       />
     </>
   );

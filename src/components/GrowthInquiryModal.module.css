@@ -1,0 +1,266 @@
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 5, 5, 0.84);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.modalContent {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  max-height: 90dvh;
+  overflow-y: auto;
+  background: linear-gradient(165deg, rgba(226, 26, 34, 0.08) 0%, #121212 36%, #0d0d0d 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 22px;
+  padding: 34px 32px 30px;
+  z-index: 10000;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.7), 0 0 40px rgba(226, 26, 34, 0.08);
+  overscroll-behavior: contain;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.closeBtn:hover {
+  background: rgba(226, 26, 34, 0.18);
+  border-color: rgba(226, 26, 34, 0.5);
+  transform: rotate(90deg);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--brand-red);
+  padding: 5px 12px;
+  border-radius: 100px;
+  border: 1px solid rgba(226, 26, 34, 0.35);
+  background: rgba(226, 26, 34, 0.08);
+  margin-bottom: 14px;
+}
+
+.badgeDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--brand-red);
+  box-shadow: 0 0 8px var(--brand-red);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: clamp(24px, 3.5vw, 30px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+  padding-right: 36px;
+}
+
+.highlight {
+  color: var(--brand-red);
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 14.5px;
+  line-height: 1.55;
+  margin-bottom: 22px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.questionList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.questionOption {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  text-align: left;
+  padding: 13px 15px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  color: #e4e4e7;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.questionOption:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.questionOption.selected {
+  background: rgba(226, 26, 34, 0.12);
+  border-color: var(--brand-red);
+  color: #ffffff;
+}
+
+.checkboxBox {
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  border-radius: 6px;
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  background: rgba(0, 0, 0, 0.35);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+.questionOption.selected .checkboxBox {
+  background: var(--brand-red);
+  border-color: var(--brand-red);
+  box-shadow: 0 0 12px rgba(226, 26, 34, 0.45);
+}
+
+.questionText {
+  font-size: 14px;
+  line-height: 1.45;
+  font-weight: 500;
+}
+
+.questionNum {
+  color: var(--brand-red);
+  font-weight: 700;
+  margin-right: 6px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 2px;
+}
+
+.inputGroup label {
+  color: #e0e0e0;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.inputGroup textarea {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 12px 15px;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  resize: vertical;
+  min-height: 82px;
+  transition: all 0.25s ease;
+}
+
+.inputGroup textarea:focus {
+  outline: none;
+  border-color: var(--brand-red);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.errorText {
+  color: #ff6b72;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.submitBtn {
+  background: var(--brand-red);
+  color: #ffffff;
+  border: none;
+  border-radius: 100px;
+  padding: 14px 26px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.25s ease;
+  margin-top: 2px;
+}
+
+.submitBtn:hover {
+  background: #ff2e37;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(226, 26, 34, 0.35);
+}
+
+@media (max-width: 600px) {
+  .modalOverlay {
+    padding: 14px;
+  }
+
+  .modalContent {
+    padding: 26px 18px 22px;
+    border-radius: 18px;
+  }
+
+  .closeBtn {
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+  }
+
+  .questionOption {
+    padding: 11px 12px;
+    gap: 10px;
+  }
+
+  .questionText {
+    font-size: 13.5px;
+  }
+}
