@@ -110,7 +110,7 @@ const GrowthInquiryModal = ({ isOpen, onClose }) => {
             </span>
 
             <h2 className={styles.title} id="growth-modal-title">
-              Need Help <span className={styles.highlight}>Growing?</span>
+              Need Help Growing <span className={styles.highlight}>Your Business?</span>
             </h2>
             <p className={styles.subtitle}>
               Tick any question below or write your own message to connect with us on WhatsApp.
