@@ -243,6 +243,7 @@ const TERMS_SECTIONS = [
       'AI platforms',
       'Analytics tools',
       'Software and API providers',
+      'More',
     ],
     outro: [
       'We are not responsible for independent changes, failures, service interruptions, pricing changes, or policies implemented by these providers.',
