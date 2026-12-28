@@ -9,6 +9,7 @@ import Audience from './components/Audience';
 import Footer from './components/Footer';
 import ContactModal from './components/ContactModal';
 import ContactPage from './components/ContactPage';
+import TermsPage from './components/TermsPage';
 import GrowthInquiryModal from './components/GrowthInquiryModal';
 import ServiceGuideModal from './components/ServiceGuideModal';
 import Preloader from './components/Preloader';
@@ -16,6 +17,9 @@ import Preloader from './components/Preloader';
 function App() {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
   const [isContactPageOpen, setIsContactPageOpen] = useState(false);
+  const [isTermsPageOpen, setIsTermsPageOpen] = useState(() =>
+    typeof window !== 'undefined' && window.location.hash === '#terms'
+  );
   const [isGrowthPopupOpen, setIsGrowthPopupOpen] = useState(false);
   const [preselectedService, setPreselectedService] = useState('');
   const [activeGuideKey, setActiveGuideKey] = useState(null);
@@ -36,8 +40,11 @@ function App() {
 
   useEffect(() => {
     hasOtherModalOpenRef.current =
-      isContactModalOpen || isContactPageOpen || Boolean(activeGuideKey);
-  }, [isContactModalOpen, isContactPageOpen, activeGuideKey]);
+      isContactModalOpen ||
+      isContactPageOpen ||
+      isTermsPageOpen ||
+      Boolean(activeGuideKey);
+  }, [isContactModalOpen, isContactPageOpen, isTermsPageOpen, activeGuideKey]);
 
   useEffect(() => {
     if (!isIntroDone || hasAutoOpenedGrowthRef.current) return undefined;
@@ -100,10 +107,20 @@ function App() {
       <Footer
         onOpenGuide={(key) => setActiveGuideKey(key)}
         onOpenContactPage={() => setIsContactPageOpen(true)}
+        onOpenTermsPage={() => setIsTermsPageOpen(true)}
       />
       <ContactPage
         isOpen={isContactPageOpen}
         onClose={() => setIsContactPageOpen(false)}
+      />
+      <TermsPage
+        isOpen={isTermsPageOpen}
+        onClose={() => {
+          setIsTermsPageOpen(false);
+          if (typeof window !== 'undefined' && window.location.hash === '#terms') {
+            window.history.replaceState(null, '', window.location.pathname + window.location.search);
+          }
+        }}
       />
       <ServiceGuideModal
         guideKey={activeGuideKey}

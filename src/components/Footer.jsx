@@ -3,7 +3,7 @@ import { FaFacebook, FaInstagram, FaLinkedin } from 'react-icons/fa';
 import BugsCreationLogo from './BugsCreationLogo';
 import styles from './Footer.module.css';
 
-const Footer = ({ onOpenGuide, onOpenContactPage }) => {
+const Footer = ({ onOpenGuide, onOpenContactPage, onOpenTermsPage }) => {
   return (
     <footer className={styles.footer} id="contact">
       <div className={`container`}>
@@ -47,6 +47,19 @@ const Footer = ({ onOpenGuide, onOpenContactPage }) => {
                   }}
                 >
                   Contact
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#terms"
+                  onClick={(e) => {
+                    if (onOpenTermsPage) {
+                      e.preventDefault();
+                      onOpenTermsPage();
+                    }
+                  }}
+                >
+                  Terms &amp; Conditions
                 </a>
               </li>
             </ul>
@@ -115,7 +128,22 @@ const Footer = ({ onOpenGuide, onOpenContactPage }) => {
 
         <div className={styles.bottom}>
           <p>&copy; {new Date().getFullYear()} Bugs Creation. All rights reserved.</p>
-          <p className={styles.credit}>Designed with ✦ purpose</p>
+          <div className={styles.bottomRight}>
+            <a
+              href="#terms"
+              className={styles.legalLink}
+              onClick={(e) => {
+                if (onOpenTermsPage) {
+                  e.preventDefault();
+                  onOpenTermsPage();
+                }
+              }}
+            >
+              Terms &amp; Conditions
+            </a>
+            <span className={styles.legalSep} aria-hidden="true">•</span>
+            <p className={styles.credit}>Designed with ✦ purpose</p>
+          </div>
         </div>
       </div>
     </footer>

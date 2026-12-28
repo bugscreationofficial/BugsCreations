@@ -114,6 +114,28 @@
   text-transform: uppercase;
 }
 
+.bottomRight {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.legalLink {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.legalLink:hover {
+  color: var(--brand-red);
+}
+
+.legalSep {
+  color: rgba(255, 255, 255, 0.2);
+}
+
 /* === TABLET === */
 @media (max-width: 1024px) {
   .grid {
