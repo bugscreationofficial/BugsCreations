@@ -1,6 +1,5 @@
 import React, { useId } from "react";
 import { motion } from "framer-motion";
-import christmasHatImg from "../assets/christmas-hat.webp";
 
 // Individual SVG subpaths so inkTrace mode can draw each letter/shape sequentially,
 // while joining them preserves exact fillRule="evenodd" cutouts for the solid logo.

@@ -137,8 +137,8 @@ const Preloader = ({ targetRef, onLogoDocked, onComplete }) => {
           }}
         >
           <BugsCreationLogo
-            height="clamp(68px, 13vw, 126px)"
-            variant="christmas"
+            height="clamp(64px, 12vw, 118px)"
+            variant="compact"
             inkTrace
             inkPhase={inkPhase}
             className={styles.logoSvg}

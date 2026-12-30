@@ -32,7 +32,7 @@ const Header = ({ openContactModal, openContactPage, logoRef, isLogoDocked = tru
               opacity: isLogoDocked ? 1 : 0,
             }}
           >
-            <BugsCreationLogo height={40} variant="christmas" />
+            <BugsCreationLogo height={40} variant="compact" />
           </span>
         </a>
 
