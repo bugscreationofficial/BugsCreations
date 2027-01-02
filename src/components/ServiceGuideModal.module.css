@@ -4,7 +4,7 @@
   width: 100%;
   height: 100vh;
   height: 100dvh;
-  z-index: 9500;
+  z-index: 9600;
   background: var(--bg-primary, #000000);
   overflow-y: auto;
   overscroll-behavior: contain;

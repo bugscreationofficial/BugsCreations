@@ -3,7 +3,13 @@ import { FaFacebook, FaInstagram, FaLinkedin } from 'react-icons/fa';
 import BugsCreationLogo from './BugsCreationLogo';
 import styles from './Footer.module.css';
 
-const Footer = ({ onOpenGuide, onOpenContactPage, onOpenTermsPage }) => {
+const Footer = ({
+  onOpenGuide,
+  onOpenServicesPage,
+  onOpenAboutPage,
+  onOpenContactPage,
+  onOpenTermsPage,
+}) => {
   return (
     <footer className={styles.footer} id="contact">
       <div className={`container`}>
@@ -33,8 +39,32 @@ const Footer = ({ onOpenGuide, onOpenContactPage, onOpenTermsPage }) => {
           <div className={styles.linksCol}>
             <h4>Navigate</h4>
             <ul>
-              <li><a href="#about">About</a></li>
-              <li><a href="#services">Services</a></li>
+              <li>
+                <a
+                  href="#about"
+                  onClick={(e) => {
+                    if (onOpenAboutPage) {
+                      e.preventDefault();
+                      onOpenAboutPage();
+                    }
+                  }}
+                >
+                  About
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  onClick={(e) => {
+                    if (onOpenServicesPage) {
+                      e.preventDefault();
+                      onOpenServicesPage();
+                    }
+                  }}
+                >
+                  Services
+                </a>
+              </li>
               <li><a href="#work">Portfolio</a></li>
               <li>
                 <a

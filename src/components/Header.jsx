@@ -4,7 +4,14 @@ import { motion, AnimatePresence } from 'framer-motion';
 import BugsCreationLogo from './BugsCreationLogo';
 import styles from './Header.module.css';
 
-const Header = ({ openContactModal, openContactPage, logoRef, isLogoDocked = true }) => {
+const Header = ({
+  openContactModal,
+  openServicesPage,
+  openAboutPage,
+  openContactPage,
+  logoRef,
+  isLogoDocked = true,
+}) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -15,9 +22,9 @@ const Header = ({ openContactModal, openContactPage, logoRef, isLogoDocked = tru
   }, []);
 
   const navLinks = [
-    { name: 'Services', href: '#services' },
-    { name: 'About', href: '#about' },
-    { name: 'Contact', href: '#contact' },
+    { name: 'Services', href: '#services', action: openServicesPage },
+    { name: 'About', href: '#about', action: openAboutPage },
+    { name: 'Contact', href: '#contact', action: openContactPage },
   ];
 
   return (
@@ -43,9 +50,9 @@ const Header = ({ openContactModal, openContactPage, logoRef, isLogoDocked = tru
               href={link.href}
               className={styles.navLink}
               onClick={(e) => {
-                if (link.name === 'Contact' && openContactPage) {
+                if (link.action) {
                   e.preventDefault();
-                  openContactPage();
+                  link.action();
                 }
               }}
             >
@@ -84,9 +91,9 @@ const Header = ({ openContactModal, openContactPage, logoRef, isLogoDocked = tru
                 className={styles.mobileLink}
                 onClick={(e) => {
                   setMobileMenuOpen(false);
-                  if (link.name === 'Contact' && openContactPage) {
+                  if (link.action) {
                     e.preventDefault();
-                    openContactPage();
+                    link.action();
                   }
                 }}
                 initial={{ opacity: 0, x: -30 }}

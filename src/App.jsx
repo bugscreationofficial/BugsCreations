@@ -9,6 +9,8 @@ import Audience from './components/Audience';
 import Footer from './components/Footer';
 import ContactModal from './components/ContactModal';
 import ContactPage from './components/ContactPage';
+import ServicesPage from './components/ServicesPage';
+import AboutPage from './components/AboutPage';
 import TermsPage from './components/TermsPage';
 import GrowthInquiryModal from './components/GrowthInquiryModal';
 import ServiceGuideModal from './components/ServiceGuideModal';
@@ -16,6 +18,12 @@ import Preloader from './components/Preloader';
 
 function App() {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
+  const [isServicesPageOpen, setIsServicesPageOpen] = useState(() =>
+    typeof window !== 'undefined' && window.location.hash === '#services'
+  );
+  const [isAboutPageOpen, setIsAboutPageOpen] = useState(() =>
+    typeof window !== 'undefined' && window.location.hash === '#about'
+  );
   const [isContactPageOpen, setIsContactPageOpen] = useState(false);
   const [isTermsPageOpen, setIsTermsPageOpen] = useState(() =>
     typeof window !== 'undefined' && window.location.hash === '#terms'
@@ -41,10 +49,19 @@ function App() {
   useEffect(() => {
     hasOtherModalOpenRef.current =
       isContactModalOpen ||
+      isServicesPageOpen ||
+      isAboutPageOpen ||
       isContactPageOpen ||
       isTermsPageOpen ||
       Boolean(activeGuideKey);
-  }, [isContactModalOpen, isContactPageOpen, isTermsPageOpen, activeGuideKey]);
+  }, [
+    isContactModalOpen,
+    isServicesPageOpen,
+    isAboutPageOpen,
+    isContactPageOpen,
+    isTermsPageOpen,
+    activeGuideKey,
+  ]);
 
   useEffect(() => {
     if (!isIntroDone || hasAutoOpenedGrowthRef.current) return undefined;
@@ -89,6 +106,8 @@ function App() {
       )}
       <Header
         openContactModal={() => openContactModal()}
+        openServicesPage={() => setIsServicesPageOpen(true)}
+        openAboutPage={() => setIsAboutPageOpen(true)}
         openContactPage={() => setIsContactPageOpen(true)}
         logoRef={headerLogoRef}
         isLogoDocked={isLogoDocked}
@@ -106,8 +125,31 @@ function App() {
       </main>
       <Footer
         onOpenGuide={(key) => setActiveGuideKey(key)}
+        onOpenServicesPage={() => setIsServicesPageOpen(true)}
+        onOpenAboutPage={() => setIsAboutPageOpen(true)}
         onOpenContactPage={() => setIsContactPageOpen(true)}
         onOpenTermsPage={() => setIsTermsPageOpen(true)}
+      />
+      <ServicesPage
+        isOpen={isServicesPageOpen}
+        onClose={() => {
+          setIsServicesPageOpen(false);
+          if (typeof window !== 'undefined' && window.location.hash === '#services') {
+            window.history.replaceState(null, '', window.location.pathname + window.location.search);
+          }
+        }}
+        onOpenGuide={(key) => setActiveGuideKey(key)}
+        onStartProject={(service) => openContactModal(service)}
+      />
+      <AboutPage
+        isOpen={isAboutPageOpen}
+        onClose={() => {
+          setIsAboutPageOpen(false);
+          if (typeof window !== 'undefined' && window.location.hash === '#about') {
+            window.history.replaceState(null, '', window.location.pathname + window.location.search);
+          }
+        }}
+        onStartProject={(service) => openContactModal(service)}
       />
       <ContactPage
         isOpen={isContactPageOpen}
